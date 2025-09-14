@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "risk": 0.7 },
+      "geometry": { "type": "Polygon", "coordinates": [[[0,0],[0,2],[2,2],[2,0],[0,0]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2, "risk": 0.3 },
+      "geometry": { "type": "Polygon", "coordinates": [[[2,0],[2,2],[4,2],[4,0],[2,0]]] }
+    }
+  ]
+}
